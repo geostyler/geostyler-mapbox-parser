@@ -1,3 +1,9 @@
+## [6.2.1](https://github.com/geostyler/geostyler-mapbox-parser/compare/v6.2.0...v6.2.1) (2026-12-08)
+
+### Bug Fixes
+
+* trigger release ([29630ac](https://github.com/geostyler/geostyler-mapbox-parser/commit/29630acdde5c858cd1e91fd4ca07eb462794841f))
+
 ## [6.2.0](https://github.com/geostyler/geostyler-mapbox-parser/compare/v6.1.1...v6.2.0) (2025-12-16)
 
 ### Features
